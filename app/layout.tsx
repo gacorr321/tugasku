@@ -44,10 +44,8 @@ export default function RootLayout({
       className={`${jakarta.variable} ${bricolage.variable} bg-background`}
       suppressHydrationWarning
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
       <body className="min-h-dvh bg-background font-sans text-foreground antialiased">
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
